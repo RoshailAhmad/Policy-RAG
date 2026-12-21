@@ -1,6 +1,6 @@
-# RAHBAR
+# Policy-RAG
 
-# RAHBAR: grounded question answering over FAST-NUCES rules, on Kubernetes
+# Policy-RAG: grounded question answering over FAST-NUCES rules, on Kubernetes
 
 [![ci](https://github.com/RoshailAhmad/Rahbar/actions/workflows/ci.yml/badge.svg?branch=dev)](https://github.com/RoshailAhmad/Rahbar/actions/workflows/ci.yml)
 [![cd](https://github.com/RoshailAhmad/Rahbar/actions/workflows/cd.yml/badge.svg)](https://github.com/RoshailAhmad/Rahbar/actions/workflows/cd.yml)
